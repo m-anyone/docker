@@ -15,6 +15,7 @@ env:
 
 jobs:
   caddy:
+    if: github.repository == 'mebtte/docker'
     runs-on: ubuntu-latest
     defaults:
       run:
